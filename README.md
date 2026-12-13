@@ -7,7 +7,9 @@ A Python-based desktop application designed to simplify student management and a
 
 <div align="center">
 
-<img src="https://github.com/Uditha-Kushan/Student-Attendance-Management-System/blob/main/Screenshot.png" alt="Student Attendance Management System Screenshot" width="850">
+<img src="https://github.com/Uditha-Kushan/Student-Attendance-Management-System/blob/main/Screenshot.png" 
+     alt="Student Attendance Management System Screenshot" 
+     width="500">
 
 </div>
 
